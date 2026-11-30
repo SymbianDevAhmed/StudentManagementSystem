@@ -1,62 +1,261 @@
-# 🎓 Student Management System
+# 🎓 Java OOP - Student Management System
 
-<p align="center">An interactive Java console app for managing students, courses, grades, and attendance.</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-26-ED8B00?style=for-the-badge" alt="Java 26">
-  <img src="https://img.shields.io/badge/Build-NetBeans%20%2F%20Ant-1B6AC6?style=for-the-badge" alt="Build NetBeans%20%2F%20Ant">
-</p>
+> A Java Object-Oriented Programming project that simulates a simple student management system for managing students, courses, grades, and attendance through an interactive console menu.
 
 ---
 
-## 📌 What the project does
+## 📌 Project Overview
 
-- **Students and courses** — Add, edit, and delete records by ID. Student IDs and course IDs must be unique within their respective lists.
-- **Grades** — Select an existing student and course, enter a score from 0 to 100, and view the student's recorded scores and arithmetic average.
-- **Attendance** — Enter `true` to increment a student's present count, or `false` to report an absence without incrementing it.
-- **Student summaries** — Display each student's ID, name, age, courses with recorded grades, present count, and grade average.
+The project demonstrates how Java and **Object-Oriented Programming (OOP)** concepts can be used to build a simple management system.
 
-Records are stored in memory. Each run starts with empty student and course lists.
+The application allows the user to:
 
----
-
-## ▶️ Run locally
-
-1. Install JDK 26 and Apache NetBeans. The checked-in [project configuration](nbproject/project.properties) targets Java 26.
-2. Clone the repository and open its root folder as a project in NetBeans.
-3. Choose JDK 26 as the project's Java platform and select **Run Project**. The entry point is [`StudentManagementSystem.java`](src/studentmanagementsystem/StudentManagementSystem.java).
-
-With Ant and JDK 26 available on the command line, you can also run `ant run` from the repository root.
+- Add students.
+- Edit student information.
+- Delete students.
+- Add courses.
+- Edit course information.
+- Delete courses.
+- Record student grades.
+- Record student attendance.
+- Display student information.
+- Calculate student average grades.
 
 ---
 
-## 🧪 Try a student record
+## ✨ Features
 
-| Menu option | Example input |
-|---|---|
-| `1` Add Student | ID `1`, name `Ahmed`, age `20` |
-| `4` Add Course | ID `101`, name `Java`, hours `3` |
-| `7` Record Grade | Student `1`, course `101`, score `85` |
-| `8` Record Attendance | Student `1`, present `true` |
-| `9` Display Students | Ahmed appears with Java at 85, an average of 85, and a present count of 1. |
+### 👨‍🎓 **Student Management**
 
-Options `2` and `3` edit or delete a student, `5` and `6` edit or delete a course, and `10` exits.
+The system provides functionality for managing student information.
 
----
+The available operations are:
 
-## 🧩 How the code is organised
-
-| Class | Responsibility |
-|---|---|
-| `StudentManagementSystem` | Runs the menu, validates IDs and grades, and stores records in collections. |
-| `Person`, `Student`, `Instructor` | Demonstrate inheritance and overriding `displayInfo()`. The menu manages student records. |
-| `Course` | Stores the course ID, name, and hours. |
-| `Grade` | Links a student and course to a recorded score. |
-
-Browse the [Java source](src/studentmanagementsystem/) and the [Ant build file](build.xml).
+- Adding a new student.
+- Editing student name and age.
+- Deleting a student.
+- Searching for a student by ID.
+- Preventing duplicate student IDs.
 
 ---
 
-## 👨‍💻 Developer
+### 📚 **Course Management**
 
-**[Ahmed Gaber](https://github.com/SymbianDevAhmed)**
+The system allows courses to be created and managed.
+
+The available operations are:
+
+- Adding a new course.
+- Editing course name and hours.
+- Deleting a course.
+- Searching for a course by ID.
+- Preventing duplicate course IDs.
+
+---
+
+### 📝 **Grade Management**
+
+The system allows grades to be recorded for students and courses.
+
+The available operations are:
+
+- Selecting a student by ID.
+- Selecting a course by ID.
+- Recording a grade.
+- Validating grades between 0 and 100.
+- Calculating the student's average grade.
+- Displaying courses and grades for each student.
+
+---
+
+### 🕒 **Attendance Management**
+
+The system provides basic attendance tracking for students.
+
+The available operations are:
+
+- Selecting a student by ID.
+- Recording whether the student is present.
+- Tracking the number of recorded attendances.
+- Displaying the attendance count for each student.
+
+---
+
+### 📊 **Student Display**
+
+The system provides a summary of each student's information.
+
+The displayed information includes:
+
+- Student ID.
+- Student name.
+- Student age.
+- Courses and grades.
+- Attendance count.
+- Average grade.
+
+---
+
+## 🧠 OOP Concepts Demonstrated
+
+This project demonstrates the following Object-Oriented Programming concepts:
+
+- Classes and Objects
+- Encapsulation
+- Inheritance
+- Polymorphism
+- Constructors
+- Getters and Setters
+- Method Overriding
+
+---
+
+### 🔹 **Encapsulation**
+
+Student, course, and grade data are stored in private fields and accessed through getters and setters.
+
+---
+
+### 🔹 **Inheritance**
+
+The `Student` and `Instructor` classes extend the `Person` class.
+
+```text
+Person
+├── Student
+└── Instructor
+```
+
+---
+
+### 🔹 **Polymorphism**
+
+The project demonstrates polymorphism by using a `Person` reference to work with `Student` and `Instructor` objects.
+
+---
+
+### 🔹 **Method Overriding**
+
+The `Student` and `Instructor` classes override the `displayInfo()` method inherited from `Person`.
+
+---
+
+## 🧠 Java Concepts Demonstrated
+
+- `ArrayList` Collections
+- `HashMap`
+- `Scanner`
+- CRUD-style operations
+- User input handling
+- Data validation
+- Object relationships
+- Collection management
+
+---
+
+## 🛠️ Technologies Used
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+<img src="https://img.shields.io/badge/NetBeans-1B6AC6?style=for-the-badge&logo=apache-netbeans-ide&logoColor=white" alt="NetBeans">
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+
+</div>
+
+---
+
+## 🏗️ Project Structure
+
+```text
+StudentManagementSystem/
+├── src/
+│   └── studentmanagementsystem/
+│       ├── Course.java
+│       ├── Grade.java
+│       ├── Instructor.java
+│       ├── Person.java
+│       ├── Student.java
+│       └── StudentManagementSystem.java
+├── nbproject/
+├── build.xml
+├── manifest.mf
+├── README.md
+└── .gitignore
+```
+
+---
+
+## ▶️ How to Run
+
+1. Open the project in NetBeans.
+2. Open `StudentManagementSystem.java`.
+3. Run the Java application.
+4. Use the interactive menu to manage students, courses, grades, and attendance.
+
+---
+
+## 📋 Main Menu
+
+```text
+===== Student Management System =====
+
+1. Add Student
+2. Edit Student
+3. Delete Student
+4. Add Course
+5. Edit Course
+6. Delete Course
+7. Record Grade
+8. Record Attendance
+9. Display Students
+10. Exit
+```
+
+---
+
+## 🔐 Data Validation
+
+The application includes basic validation to improve data consistency.
+
+The system:
+
+- Prevents duplicate student IDs.
+- Prevents duplicate course IDs.
+- Checks whether a student exists before editing or deleting.
+- Checks whether a course exists before editing or deleting.
+- Checks whether a student exists before recording grades.
+- Checks whether a course exists before recording grades.
+- Validates grades between 0 and 100.
+
+---
+
+## 🎯 Learning Objective
+
+The purpose of this project is to strengthen practical understanding of **Java Object-Oriented Programming** by building a simple interactive management system.
+
+The project provides practical experience with:
+
+- Managing collections of objects.
+- Working with classes and objects.
+- Applying inheritance and polymorphism.
+- Using `ArrayList` to manage data.
+- Using `HashMap` for attendance tracking.
+- Handling user input with `Scanner`.
+- Implementing CRUD-style operations.
+- Using Git and GitHub for version control.
+
+---
+
+## 📖 Project Summary
+
+This project combines Java fundamentals, Object-Oriented Programming, and Java Collections to create a simple console-based **Student Management System**.
+
+It demonstrates how multiple classes can work together to manage students, courses, grades, and attendance through a single interactive application.
+
+---
+
+## 👨‍💻 Author
+
+**Ahmed Gaber**
